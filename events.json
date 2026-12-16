@@ -1,0 +1,26 @@
+[
+  {
+    "repository": "microsoft/vscode",
+    "description": "Visual Studio Code",
+    "language": "TypeScript",
+    "starred_at": "2025-11-18"
+  },
+  {
+    "repository": "torvalds/linux",
+    "description": "Linux kernel source tree",
+    "language": "C",
+    "starred_at": "2025-10-04"
+  },
+  {
+    "repository": "denoland/deno",
+    "description": "A modern runtime for JavaScript and TypeScript",
+    "language": "Rust",
+    "starred_at": "2025-08-22"
+  },
+  {
+    "repository": "rust-lang/rust",
+    "description": "Empowering everyone to build reliable and efficient software",
+    "language": "Rust",
+    "starred_at": "2025-06-11"
+  }
+]
